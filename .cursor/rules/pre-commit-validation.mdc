@@ -16,4 +16,4 @@ uv run pytest -s
 
 格式问题优先用 `uv run ruff format` 自动修复，不要只改代码却跳过 format。
 
-若已安装 pre-commit hook（`uv run pre-commit install`），`git commit` 会自动跑 ruff 与 ty；仍应在提交前手动跑完整 pytest。
+在 Python 3.11 或更新版本的项目环境中，运行 `uv run pre-commit install` 安装提交钩子。钩子会自动运行 ruff 和 ty。提交前仍需手动跑完整 pytest。

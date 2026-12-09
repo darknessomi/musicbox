@@ -60,8 +60,12 @@ dev = [
   "pytest>=8.3",
   "ruff>=0.15",
   "ty>=0.0.40",
-  "pre-commit>=4.6",
+  "pre-commit>=4.6; python_version >= '3.11'",
 ]
+
+[tool.uv]
+# Patched filelock releases require Python 3.11 or newer.
+constraint-dependencies = ["filelock>=4.3.0"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
